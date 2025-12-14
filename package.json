@@ -1,0 +1,27 @@
+{
+  "name": "massage-organizer-bot",
+  "version": "1.0.0",
+  "description": "Telegram-бот для записи клиентов массажного кабинета",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "massage",
+    "organizer"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "telegraf": "^4.16.3",
+    "sqlite3": "^5.1.7",
+    "node-schedule": "^2.1.1",
+    "xlsx": "^0.18.5",
+    "dotenv": "^16.4.5"
+  }
+}
+
